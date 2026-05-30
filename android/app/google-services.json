@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1054845438934",
+    "project_id": "shyam-academy",
+    "storage_bucket": "shyam-academy.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1054845438934:android:179e8fbb4b9ce9ec553277",
+        "android_client_info": {
+          "package_name": "com.example.coaching_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBDwngLyjUhZ3GFmpkVnYkBMgBuh8Zfxjg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
